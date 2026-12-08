@@ -321,7 +321,7 @@ A Telegram Mini App for creative studio workflows, including order management, p
 
 ### Contribution history
 
-<img width="100%" src="https://raw.githubusercontent.com/aferapokitaysky/aferapokitaysky/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+<img width="100%" src="./assets/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
 
 <br/><br/>
 
