@@ -375,4 +375,3 @@ A Telegram Mini App for creative studio workflows, including order management, p
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080c16,45:14213d,100:2563eb&height=100&section=footer" />
 
 </div>
-```
