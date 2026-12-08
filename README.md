@@ -38,7 +38,7 @@
 
 ---
 
-## 01 / Profile
+## Profile
 
 <table>
 <tr>
@@ -59,13 +59,13 @@ I also spend time exploring cybersecurity, reverse engineering, network traffic,
 
 ### Current focus
 
-<img src="https://img.shields.io/badge/01-Backend%20Development-172554?style=flat-square" />
+<img src="https://img.shields.io/badge/Backend%20Development-172554?style=flat-square" />
 
-<img src="https://img.shields.io/badge/02-System%20Design-172554?style=flat-square" />
+<img src="https://img.shields.io/badge/System%20Design-172554?style=flat-square" />
 
-<img src="https://img.shields.io/badge/03-Desktop%20Software-172554?style=flat-square" />
+<img src="https://img.shields.io/badge/Desktop%20Software-172554?style=flat-square" />
 
-<img src="https://img.shields.io/badge/04-Security%20Research-172554?style=flat-square" />
+<img src="https://img.shields.io/badge/Security%20Research-172554?style=flat-square" />
 
 <br/>
 
@@ -87,7 +87,7 @@ Open to opportunities
 
 ---
 
-## 02 / Technology
+## Technology
 
 <div align="center">
 
@@ -140,7 +140,7 @@ Open to opportunities
 
 ---
 
-## 03 / Selected projects
+## Selected projects
 
 <div align="center">
 
@@ -267,7 +267,7 @@ A Telegram Mini App for creative studio workflows, including order management, p
 
 ---
 
-## 04 / Engineering interests
+## Engineering interests
 
 <table>
 <tr>
@@ -315,7 +315,7 @@ A Telegram Mini App for creative studio workflows, including order management, p
 
 ---
 
-## 05 / GitHub activity
+## GitHub activity
 
 <div align="center">
 
@@ -333,7 +333,7 @@ A Telegram Mini App for creative studio workflows, including order management, p
 
 ---
 
-## 06 / Contact
+## Contact
 
 <div align="center">
 
