@@ -142,33 +142,135 @@ Open to opportunities
 
 ## Selected projects
 
-| Project | Overview | Links |
-| --- | --- | --- |
-| **0xDash**<br><sub>OSINT / Web</sub> | An investigation board for public data, linked entities and file analysis. Results can be mapped and exported.<br><sub>`TypeScript` `Next.js` `NestJS` `PostgreSQL`</sub> | <a href="https://portfolio.aferapokitaysky.app/project-0xdash.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/0xDash-OSINT-tool"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> |
-| **Poruch**<br><sub>Web / MVP</sub> | A local events platform with a map and participation requests. The public repository contains a partial MVP.<br><sub>`C#` `.NET` `Next.js`</sub> | <a href="https://portfolio.aferapokitaysky.app/project-poruch.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/poruch"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> |
-| **SHO Events**<br><sub>Web / Events</sub> | A multilingual event agency website with service pages and Telegram delivery of enquiries.<br><sub>`React` `TypeScript` `Express`</sub> | <a href="https://portfolio.aferapokitaysky.app/project-sho-events.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/sho-events"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> <a href="https://shoevents.org"><img src="https://img.shields.io/badge/Live-111827?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Live" /></a> |
-| **Anonymous Creo**<br><sub>Telegram Mini App</sub> | A creative studio Mini App for orders, balance payments, referrals and background media processing.<br><sub>`TypeScript` `Fastify` `PostgreSQL` `Redis`</sub> | <a href="https://portfolio.aferapokitaysky.app/project-anonymous-creo.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://t.me/anoncreo_bot"><img src="https://img.shields.io/badge/Telegram-111827?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a> |
-| **Slate Capital**<br><sub>Web / Finance</sub> | A bilingual site with a content management area and live preview.<br><sub>`Node.js` `Express` `PostgreSQL`</sub> | <a href="https://portfolio.aferapokitaysky.app/project-slate-capital.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/slate-capital-site"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> |
-| **Aferapokitaysky Player**<br><sub>Desktop / macOS</sub> | A native macOS media player with a notch mini-player and visualizer, plus an experimental Windows port.<br><sub>`Swift` `AppKit` `Tauri`</sub> | <a href="https://portfolio.aferapokitaysky.app/project-player.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/music-player"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> |
-| **KGTA Alert**<br><sub>Operations / Audio</sub> | A campus audio notification system with an operator interface and a Windows edge service.<br><sub>`C#` `ASP.NET Core` `SignalR`</sub> | <a href="https://portfolio.aferapokitaysky.app/project-kpk-alert.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/kpk-alert"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> |
-| **Loupe**<br><sub>Desktop / Network</sub> | A Windows network inspector that links packets to domains and processes, with a local HTTP(S) debugging proxy.<br><sub>`C#` `.NET 8` `C++` `Npcap`</sub> | <a href="https://portfolio.aferapokitaysky.app/project-loupe.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/Loupe"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> |
-| **TaskHunt**<br><sub>Web / Marketplace</sub> | A freelance marketplace with crypto escrow, order management, messaging and disputes.<br><sub>`Next.js` `NestJS` `PostgreSQL` `Redis`</sub> | <a href="https://github.com/aferapokitaysky/taskhuntweb"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> |
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/projects/0xdash.png" width="96" height="64" alt="0xDash logo" />
+<h3>0xDash</h3>
+<p><sub>OSINT / Web</sub></p>
+<p>An investigation workspace for public data, linked entities and file metadata. The board supports maps and export of results.</p>
+<p><code>TypeScript</code> · <code>Next.js</code> · <code>NestJS</code> · <code>PostgreSQL</code></p>
+<p><a href="https://portfolio.aferapokitaysky.app/project-0xdash.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/0xDash-OSINT-tool"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/projects/poruch.png" width="96" height="64" alt="Poruch logo" />
+<h3>Poruch</h3>
+<p><sub>Web / MVP</sub></p>
+<p>A local events platform with a map and participation requests. The public repository contains a partial MVP.</p>
+<p><code>C#</code> · <code>.NET</code> · <code>Next.js</code></p>
+<p><a href="https://portfolio.aferapokitaysky.app/project-poruch.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/poruch"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/projects/sho-events.png" width="96" height="64" alt="SHO Events logo" />
+<h3>SHO Events</h3>
+<p><sub>Web / Events</sub></p>
+<p>A multilingual event agency website with service pages and forms that send enquiries to Telegram.</p>
+<p><code>React</code> · <code>TypeScript</code> · <code>Express</code></p>
+<p><a href="https://portfolio.aferapokitaysky.app/project-sho-events.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/sho-events"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> <a href="https://shoevents.org"><img src="https://img.shields.io/badge/Live-111827?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Live" /></a></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/projects/anonymous-creo.png" width="96" height="64" alt="Anonymous Creo logo" />
+<h3>Anonymous Creo</h3>
+<p><sub>Telegram Mini App</sub></p>
+<p>A Telegram Mini App for creative orders, balance payments and referrals. Media processing runs in the background.</p>
+<p><code>TypeScript</code> · <code>Fastify</code> · <code>PostgreSQL</code> · <code>Redis</code></p>
+<p><a href="https://portfolio.aferapokitaysky.app/project-anonymous-creo.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://t.me/anoncreo_bot"><img src="https://img.shields.io/badge/Telegram-111827?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/projects/slate.png" width="96" height="64" alt="Slate Capital logo" />
+<h3>Slate Capital</h3>
+<p><sub>Web / Finance</sub></p>
+<p>A bilingual finance website with a CMS for editing content and previewing changes.</p>
+<p><code>Node.js</code> · <code>Express</code> · <code>PostgreSQL</code></p>
+<p><a href="https://portfolio.aferapokitaysky.app/project-slate-capital.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/slate-capital-site"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/projects/player.png" width="96" height="64" alt="Aferapokitaysky Player logo" />
+<h3>Aferapokitaysky Player</h3>
+<p><sub>Desktop / macOS</sub></p>
+<p>A native macOS media player with a notch mini-player and live visualizer. The Windows port is experimental.</p>
+<p><code>Swift</code> · <code>AppKit</code> · <code>Tauri</code></p>
+<p><a href="https://portfolio.aferapokitaysky.app/project-player.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/music-player"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/projects/kgta-alert.png" width="96" height="64" alt="KGTA Alert logo" />
+<h3>KGTA Alert</h3>
+<p><sub>Operations / Audio</sub></p>
+<p>A campus audio notification system with an operator interface and a Windows service for local playback.</p>
+<p><code>C#</code> · <code>ASP.NET Core</code> · <code>SignalR</code></p>
+<p><a href="https://portfolio.aferapokitaysky.app/project-kpk-alert.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/kpk-alert"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/projects/loupe.png" width="96" height="64" alt="Loupe logo" />
+<h3>Loupe</h3>
+<p><sub>Desktop / Network</sub></p>
+<p>A Windows network inspector that maps captured traffic to domains and processes, with a local HTTP(S) debugging proxy.</p>
+<p><code>C#</code> · <code>.NET 8</code> · <code>C++</code> · <code>Npcap</code></p>
+<p><a href="https://portfolio.aferapokitaysky.app/project-loupe.html"><img src="https://img.shields.io/badge/Case-111827?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Case" /></a> <a href="https://github.com/aferapokitaysky/Loupe"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/projects/taskhunt.png" width="96" height="64" alt="TaskHunt logo" />
+<h3>TaskHunt</h3>
+<p><sub>Web / Marketplace</sub></p>
+<p>A freelance marketplace with crypto escrow, order management, messaging and dispute handling.</p>
+<p><code>Next.js</code> · <code>NestJS</code> · <code>PostgreSQL</code> · <code>Redis</code></p>
+<p><a href="https://github.com/aferapokitaysky/taskhuntweb"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/projects/p2phunt.svg" width="96" height="64" alt="P2PHunt logo" />
+<h3>P2PHunt</h3>
+<p><sub>Web / P2P</sub></p>
+<p>An operations workspace for P2P deals, balances and rates across connected accounts.</p>
+<p><code>TypeScript</code> · <code>React</code></p>
+<p><a href="https://github.com/aferapokitaysky/p2phunt"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+</tr>
+</table>
 
-<details>
-<summary><strong>Additional projects</strong></summary>
+## Additional projects
 
-<br/>
-
-| Project | Description |
-|:--|:--|
-| [P2PHunt](https://github.com/aferapokitaysky/p2phunt) | P2P operations dashboard for deal management, balances, rates, and automation. |
-| [Nox](https://github.com/aferapokitaysky/Nox) | Self-custodial macOS wallet prototype using SwiftUI and Rust. |
-| [JARVIS Gesture Overlay](https://github.com/aferapokitaysky/jarvis-app) | Touchless macOS interaction using hand tracking and a native Cocoa interface. |
-| [Slate Capital](https://github.com/aferapokitaysky/slate-capital-site) | Bilingual website with an Express and PostgreSQL CMS. |
-| [Lindoy Travel](https://github.com/aferapokitaysky/lindoy-travel) | Travel platform with a Three.js globe, booking functionality, and administration panel. |
-| [Portfolio](https://github.com/aferapokitaysky/portfolio) | Personal portfolio with multilingual content and GitHub API integration. |
-
-</details>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Nox</h3>
+<p><sub>Desktop / Wallet</sub></p>
+<p>A self-custodial macOS wallet prototype with a SwiftUI client and Rust API.</p>
+<p><code>SwiftUI</code> · <code>Rust</code></p>
+<p><a href="https://github.com/aferapokitaysky/Nox"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>JARVIS Gesture Overlay</h3>
+<p><sub>Desktop / macOS</sub></p>
+<p>A native macOS overlay for touchless interaction using hand tracking.</p>
+<p><code>Python</code> · <code>MediaPipe</code> · <code>Cocoa</code></p>
+<p><a href="https://github.com/aferapokitaysky/jarvis-app"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Lindoy Travel</h3>
+<p><sub>Web / Travel</sub></p>
+<p>A bilingual travel site with a 3D globe, booking forms and an administration panel.</p>
+<p><code>Flask</code> · <code>Three.js</code></p>
+<p><a href="https://github.com/aferapokitaysky/lindoy-travel"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Portfolio</h3>
+<p><sub>Web / Portfolio</sub></p>
+<p>A multilingual portfolio with static case pages and custom background animation.</p>
+<p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+<p><a href="https://github.com/aferapokitaysky/portfolio"><img src="https://img.shields.io/badge/Code-111827?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a> <a href="https://portfolio.aferapokitaysky.app/"><img src="https://img.shields.io/badge/Live-111827?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Live" /></a></p>
+</td>
+</tr>
+</table>
 
 ---
 
