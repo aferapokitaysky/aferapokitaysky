@@ -31,6 +31,23 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      - name: Применить монохромную палитру
+        run: |
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import re
+
+          colors = {
+              "cs": "#111111", "ce": "#e6e6e6", "c0": "#e6e6e6",
+              "c1": "#bdbdbd", "c2": "#999999", "c3": "#666666", "c4": "#222222",
+          }
+          for svg in Path("dist").glob("*.svg"):
+              content = svg.read_text()
+              for name, color in colors.items():
+                  content = re.sub(rf"(--{name}:)[^;}}]+", rf"\g<1>{color}", content)
+              svg.write_text(content)
+          PYTHON
+
       - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
