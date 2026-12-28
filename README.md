@@ -142,112 +142,135 @@ Open to opportunities
 
 ## Selected projects
 
-<div align="center">
-
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/WEB%20APPLICATION-2563eb?style=flat-square" />
+### 0xDash
 
-### TaskHunt
+**OSINT / Web**
 
-A freelance marketplace with crypto escrow, order management, real-time messaging, dispute handling, and role-based access control.
+An investigation board for public data, linked entities and file analysis. Results can be mapped and exported.
 
-**Stack**
+`TypeScript` `Next.js` `NestJS` `PostgreSQL`
 
-`Next.js` `NestJS` `PostgreSQL` `Redis`
-
-<a href="https://github.com/aferapokitaysky/taskhuntweb">SOURCE CODE</a>
-&nbsp;·&nbsp;
-<a href="https://taskhunt.lol">LIVE PROJECT</a>
+<a href="https://portfolio.aferapokitaysky.app/project-0xdash.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Case study" /></a> &nbsp; <a href="https://github.com/aferapokitaysky/0xDash-OSINT-tool"><img src="https://img.shields.io/badge/Source_code-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/DESKTOP%20%2F%20NETWORK-2563eb?style=flat-square" />
+### Poruch
 
-### Loupe
+**Web / MVP**
 
-A Windows network inspection tool that correlates captured traffic with domains and running processes. Includes packet capture and HTTP(S) debugging.
+A local events platform with a map and participation requests. The public repository contains a partial MVP.
 
-**Stack**
+`C#` `.NET` `Next.js`
 
-`C#` `.NET 8` `C++` `Npcap`
-
-<a href="https://github.com/aferapokitaysky/Loupe">SOURCE CODE</a>
+<a href="https://portfolio.aferapokitaysky.app/project-poruch.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Case study" /></a> &nbsp; <a href="https://github.com/aferapokitaysky/poruch"><img src="https://img.shields.io/badge/Source_code-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/OSINT%20%2F%20WEB-2563eb?style=flat-square" />
-
-### OSINT Platform
-
-An investigation workspace for public-source research, entity relationships, alerts, background queues, and audit logs.
-
-**Stack**
-
-`Next.js` `NestJS` `PostgreSQL` `OpenSearch`
-
-<a href="https://github.com/aferapokitaysky/OSINT-dashboard">SOURCE CODE</a>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-2563eb?style=flat-square" />
 
 ### SHO Events
 
-A multilingual website for an event production agency, featuring service pages, lead generation, and backend integrations.
+**Web / Events**
 
-**Stack**
+A multilingual event agency website with service pages and Telegram delivery of enquiries.
 
 `React` `TypeScript` `Express`
 
-<a href="https://github.com/aferapokitaysky/sho-events">SOURCE CODE</a>
-&nbsp;·&nbsp;
-<a href="https://shoevents.org">LIVE PROJECT</a>
+<a href="https://portfolio.aferapokitaysky.app/project-sho-events.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Case study" /></a> &nbsp; <a href="https://github.com/aferapokitaysky/sho-events"><img src="https://img.shields.io/badge/Source_code-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a> &nbsp; <a href="https://shoevents.org"><img src="https://img.shields.io/badge/Live_site-111827?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live site" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### Anonymous Creo
+
+**Telegram Mini App**
+
+A creative studio Mini App for orders, balance payments, referrals and background media processing.
+
+`TypeScript` `Fastify` `PostgreSQL` `Redis`
+
+<a href="https://portfolio.aferapokitaysky.app/project-anonymous-creo.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Case study" /></a> &nbsp; <a href="https://t.me/anoncreo_bot"><img src="https://img.shields.io/badge/Telegram-111827?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/NATIVE%20APPLICATION-2563eb?style=flat-square" />
+### Slate Capital
 
-### Aferapokitaysky Player
+**Web / Finance**
 
-A native macOS media player with a notch mini-player and live visualizer, alongside an experimental Windows port.
+A bilingual site with a content management area and live preview.
 
-**Stack**
+`Node.js` `Express` `PostgreSQL`
 
-`Swift` `AppKit` `Tauri`
-
-<a href="https://github.com/aferapokitaysky/music-player">SOURCE CODE</a>
+<a href="https://portfolio.aferapokitaysky.app/project-slate-capital.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Case study" /></a> &nbsp; <a href="https://github.com/aferapokitaysky/slate-capital-site"><img src="https://img.shields.io/badge/Source_code-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/TELEGRAM%20MINI%20APP-2563eb?style=flat-square" />
+### Aferapokitaysky Player
 
-### Anonymous Creo
+**Desktop / macOS**
 
-A Telegram Mini App for creative studio workflows, including order management, payments, referrals, administration, and media processing.
+A native macOS media player with a notch mini-player and visualizer, plus an experimental Windows port.
 
-**Stack**
+`Swift` `AppKit` `Tauri`
 
-`TypeScript` `Fastify` `PostgreSQL` `Redis`
+<a href="https://portfolio.aferapokitaysky.app/project-player.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Case study" /></a> &nbsp; <a href="https://github.com/aferapokitaysky/music-player"><img src="https://img.shields.io/badge/Source_code-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
 
-<a href="https://portfolio.aferapokitaysky.app/project.html?project=anonymous-creo">PROJECT DETAILS</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### KGTA Alert
+
+**Operations / Audio**
+
+A campus audio notification system with an operator interface and a Windows edge service.
+
+`C#` `ASP.NET Core` `SignalR`
+
+<a href="https://portfolio.aferapokitaysky.app/project-kpk-alert.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Case study" /></a> &nbsp; <a href="https://github.com/aferapokitaysky/kpk-alert"><img src="https://img.shields.io/badge/Source_code-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### Loupe
+
+**Desktop / Network**
+
+A Windows network inspector that links packets to domains and processes, with a local HTTP(S) debugging proxy.
+
+`C#` `.NET 8` `C++` `Npcap`
+
+<a href="https://portfolio.aferapokitaysky.app/project-loupe.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Case study" /></a> &nbsp; <a href="https://github.com/aferapokitaysky/Loupe"><img src="https://img.shields.io/badge/Source_code-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+
+### TaskHunt
+
+**Web / Marketplace**
+
+A freelance marketplace with crypto escrow, order management, messaging and disputes.
+
+`Next.js` `NestJS` `PostgreSQL` `Redis`
+
+<a href="https://github.com/aferapokitaysky/taskhuntweb"><img src="https://img.shields.io/badge/Source_code-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
 
 </td>
 </tr>
 </table>
-
-</div>
 
 <details>
 <summary><strong>Additional projects</strong></summary>
