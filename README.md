@@ -1,61 +1,377 @@
+
 <div align="center">
 
-<a href="https://portfolio.aferapokitaysky.app/">
-  <img src="./assets/profile-banner.png" alt="PTRKXLORD — Danylo Korovaynyy, full-stack developer" width="100%" />
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080c16,45:14213d,100:2563eb&height=210&section=header&text=ptrkxlord&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%2F%20BACKEND%20%2F%20SYSTEMS&descSize=13&descColor=cbd5e1&descAlignY=59&animation=fadeIn" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems.;Full-Stack+%26+Backend+Development.;Desktop+Applications+%26+Systems.;Exploring+Cybersecurity+%26+Reverse+Engineering." />
 
 <br/><br/>
 
-[Portfolio](https://portfolio.aferapokitaysky.app/) · [Telegram](https://t.me/cia0x) · [Email](mailto:emoclxn481@gmail.com)
+<a href="https://portfolio.aferapokitaysky.app">
+  <img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=60A5FA" />
+</a>
+<a href="https://github.com/aferapokitaysky">
+  <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=ffffff" />
+</a>
+<a href="https://t.me/cia0x">
+  <img src="https://img.shields.io/badge/TELEGRAM-111827?style=for-the-badge&logo=telegram&logoColor=60A5FA" />
+</a>
+<a href="mailto:emoclxn481@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=ffffff" />
+</a>
 
 </div>
 
-## About me
+<br/>
 
-I'm Danylo, a developer from Ukraine working on web products, desktop applications and network analysis tools. I build APIs and interfaces, connect services and work with data from the database to the screen.
+<div align="center">
 
-My portfolio covers client work and personal projects, including investigation tools, a native macOS player and a campus notification system. I write about the implementation and scope of each project in its case study.
+| SOFTWARE DEVELOPMENT | BACKEND ENGINEERING | SECURITY RESEARCH |
+|:---:|:---:|:---:|
+| Application architecture | APIs and databases | Network analysis |
+| Web and desktop apps | Distributed systems | Reverse engineering |
+| Integrations and tooling | Performance and debugging | Digital forensics |
 
-**English** B2 · **Location** Ukraine · **Availability** Open to opportunities
+</div>
+
+---
+
+## Profile
+
+<table>
+<tr>
+<td width="62%" valign="top">
+
+### About me
+
+I'm a software developer from Ukraine focused on full-stack applications, backend engineering, and desktop software.
+
+My primary stack is TypeScript, React, Next.js, Node.js, and PostgreSQL. I also work with C#, .NET, Python, Swift, Rust, and C++.
+
+I enjoy understanding how systems work beyond the interface: application architecture, data flow, APIs, integrations, performance, and operating system behavior.
+
+I also spend time exploring cybersecurity, reverse engineering, network traffic, and digital forensics.
+
+</td>
+<td width="38%" valign="top">
+
+### Current focus
+
+<img src="https://img.shields.io/badge/Backend%20Development-172554?style=flat-square" />
+
+<img src="https://img.shields.io/badge/System%20Design-172554?style=flat-square" />
+
+<img src="https://img.shields.io/badge/Desktop%20Software-172554?style=flat-square" />
+
+<img src="https://img.shields.io/badge/Security%20Research-172554?style=flat-square" />
+
+<br/>
+
+**Location**
+
+Ukraine
+
+**English**
+
+B2
+
+**Availability**
+
+Open to opportunities
+
+</td>
+</tr>
+</table>
+
+---
+
+## Technology
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,cpp,swift,rust&theme=dark" />
+
+<br/><br/>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" />
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,flask,fastapi&theme=dark" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,redis,mysql,prisma&theme=dark" />
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### Infrastructure
+
+<img src="https://skillicons.dev/icons?i=docker,linux,nginx,bash,githubactions&theme=dark" />
+
+</td>
+</tr>
+</table>
+
+### Development tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma&theme=dark" />
+
+</div>
+
+---
 
 ## Selected projects
 
-| Project | What I built | Stack |
-| --- | --- | --- |
-| [0xDash](https://portfolio.aferapokitaysky.app/project-0xdash.html) · [Code](https://github.com/aferapokitaysky/0xDash-OSINT-tool) | Investigation board for public data, entity links and file analysis. | Next.js, NestJS, PostgreSQL, OpenSearch |
-| [Poruch](https://portfolio.aferapokitaysky.app/project-poruch.html) · [Code](https://github.com/aferapokitaysky/poruch) | Local events platform, with a map and participation flows. The repository contains a partial MVP. | C#, .NET, Next.js |
-| [SHO Events](https://portfolio.aferapokitaysky.app/project-sho-events.html) · [Code](https://github.com/aferapokitaysky/sho-events) | Multilingual agency website with service pages and Telegram delivery of enquiries. | React, TypeScript, Express |
-| [Anonymous Creo](https://portfolio.aferapokitaysky.app/project-anonymous-creo.html) | Telegram Mini App for creative orders, balance payments, referrals and background media processing. | TypeScript, Fastify, PostgreSQL, Redis, ffmpeg |
-| [Slate Capital](https://portfolio.aferapokitaysky.app/project-slate-capital.html) · [Code](https://github.com/aferapokitaysky/slate-capital-site) | Bilingual finance site with an editable CMS and live preview. | Node.js, Express, PostgreSQL |
-| [Aferapokitaysky Player](https://portfolio.aferapokitaysky.app/project-player.html) · [Code](https://github.com/aferapokitaysky/music-player) | Native macOS media player with a notch mini-player and visualizer. | Swift, AppKit, Tauri |
-| [KGTA Alert](https://portfolio.aferapokitaysky.app/project-kpk-alert.html) · [Code](https://github.com/aferapokitaysky/kpk-alert) | Campus audio notification system with an operator interface and Windows edge service. | C#, ASP.NET Core, SignalR |
-| [Loupe](https://portfolio.aferapokitaysky.app/project-loupe.html) · [Code](https://github.com/aferapokitaysky/Loupe) | Windows network inspector with process attribution and a local HTTP(S) debugging proxy. | C#, .NET, C++, Npcap |
+<div align="center">
 
-## More projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- [TaskHunt](https://github.com/aferapokitaysky/taskhuntweb) — freelance marketplace with crypto escrow and order management.
-- [Tracefold](https://github.com/aferapokitaysky/blockchain_view) — early prototype for exploring blockchain fund flows.
-- [P2PHunt](https://github.com/aferapokitaysky/p2phunt) — workspace for P2P deals, balances and rates.
-- [Nox](https://github.com/aferapokitaysky/Nox) — self-custodial macOS wallet prototype.
-- [JARVIS Gesture Overlay](https://github.com/aferapokitaysky/jarvis-app) — hand-tracking controls for macOS.
-- [Lindoy Travel](https://github.com/aferapokitaysky/lindoy-travel) — travel site with a 3D globe and booking forms.
+<img src="https://img.shields.io/badge/WEB%20APPLICATION-2563eb?style=flat-square" />
 
-## Stack
+### TaskHunt
 
-| Area | Tools |
-| --- | --- |
-| Web | TypeScript, React, Next.js, HTML, CSS, Vite |
-| Backend | Node.js, NestJS, Express, Fastify, ASP.NET Core |
-| Data | PostgreSQL, Redis, Prisma, OpenSearch |
-| Desktop | C#, .NET, Swift, AppKit, Tauri |
-| Tooling | Git, Docker, Linux, GitHub Actions |
+A freelance marketplace with crypto escrow, order management, real-time messaging, dispute handling, and role-based access control.
+
+**Stack**
+
+`Next.js` `NestJS` `PostgreSQL` `Redis`
+
+<a href="https://github.com/aferapokitaysky/taskhuntweb">SOURCE CODE</a>
+&nbsp;·&nbsp;
+<a href="https://taskhunt.lol">LIVE PROJECT</a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/DESKTOP%20%2F%20NETWORK-2563eb?style=flat-square" />
+
+### Loupe
+
+A Windows network inspection tool that correlates captured traffic with domains and running processes. Includes packet capture and HTTP(S) debugging.
+
+**Stack**
+
+`C#` `.NET 8` `C++` `Npcap`
+
+<a href="https://github.com/aferapokitaysky/Loupe">SOURCE CODE</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/OSINT%20%2F%20WEB-2563eb?style=flat-square" />
+
+### OSINT Platform
+
+An investigation workspace for public-source research, entity relationships, alerts, background queues, and audit logs.
+
+**Stack**
+
+`Next.js` `NestJS` `PostgreSQL` `OpenSearch`
+
+<a href="https://github.com/aferapokitaysky/OSINT-dashboard">SOURCE CODE</a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-2563eb?style=flat-square" />
+
+### SHO Events
+
+A multilingual website for an event production agency, featuring service pages, lead generation, and backend integrations.
+
+**Stack**
+
+`React` `TypeScript` `Express`
+
+<a href="https://github.com/aferapokitaysky/sho-events">SOURCE CODE</a>
+&nbsp;·&nbsp;
+<a href="https://shoevents.org">LIVE PROJECT</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/NATIVE%20APPLICATION-2563eb?style=flat-square" />
+
+### Aferapokitaysky Player
+
+A native macOS media player with a notch mini-player and live visualizer, alongside an experimental Windows port.
+
+**Stack**
+
+`Swift` `AppKit` `Tauri`
+
+<a href="https://github.com/aferapokitaysky/music-player">SOURCE CODE</a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/TELEGRAM%20MINI%20APP-2563eb?style=flat-square" />
+
+### Anonymous Creo
+
+A Telegram Mini App for creative studio workflows, including order management, payments, referrals, administration, and media processing.
+
+**Stack**
+
+`TypeScript` `Fastify` `PostgreSQL` `Redis`
+
+<a href="https://portfolio.aferapokitaysky.app/project.html?project=anonymous-creo">PROJECT DETAILS</a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<details>
+<summary><strong>Additional projects</strong></summary>
+
+<br/>
+
+| Project | Description |
+|:--|:--|
+| [P2PHunt](https://github.com/aferapokitaysky/p2phunt) | P2P operations dashboard for deal management, balances, rates, and automation. |
+| [Nox](https://github.com/aferapokitaysky/Nox) | Self-custodial macOS wallet prototype using SwiftUI and Rust. |
+| [JARVIS Gesture Overlay](https://github.com/aferapokitaysky/jarvis-app) | Touchless macOS interaction using hand tracking and a native Cocoa interface. |
+| [Slate Capital](https://github.com/aferapokitaysky/slate-capital-site) | Bilingual website with an Express and PostgreSQL CMS. |
+| [Lindoy Travel](https://github.com/aferapokitaysky/lindoy-travel) | Travel platform with a Three.js globe, booking functionality, and administration panel. |
+| [Portfolio](https://github.com/aferapokitaysky/portfolio) | Personal portfolio with multilingual content and GitHub API integration. |
+
+</details>
+
+---
+
+## Engineering interests
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Software engineering
+
+- Backend architecture
+- REST API design
+- Database modeling
+- Distributed systems
+- Application performance
+- Desktop development
+- Automation and tooling
+
+</td>
+<td width="50%" valign="top">
+
+### Cybersecurity
+
+- Malware analysis
+- Reverse engineering
+- Network traffic analysis
+- Windows internals
+- Web application security
+- Digital forensics
+- OSINT
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**Research toolkit**
+
+<img src="https://img.shields.io/badge/Wireshark-111827?style=flat-square&logo=wireshark&logoColor=60A5FA" />
+<img src="https://img.shields.io/badge/Nmap-111827?style=flat-square&logo=linux&logoColor=60A5FA" />
+<img src="https://img.shields.io/badge/Scapy-111827?style=flat-square&logo=python&logoColor=60A5FA" />
+<img src="https://img.shields.io/badge/Npcap-111827?style=flat-square" />
+<img src="https://img.shields.io/badge/VirusTotal-111827?style=flat-square&logo=virustotal&logoColor=60A5FA" />
+<img src="https://img.shields.io/badge/Hybrid%20Analysis-111827?style=flat-square" />
+
+</div>
+
+---
 
 ## GitHub activity
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/aferapokitaysky/aferapokitaysky/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution history" />
+
+### Contribution history
+
+<img width="100%" src="./assets/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+
+<br/><br/>
+
+<a href="https://github.com/aferapokitaysky?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-172554?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
 </div>
+
+---
 
 ## Contact
 
-[Portfolio](https://portfolio.aferapokitaysky.app/) · [Telegram](https://t.me/cia0x) · [Email](mailto:emoclxn481@gmail.com)
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+<a href="https://portfolio.aferapokitaysky.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-2563eb?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+</td>
+<td align="center" width="25%">
+
+<a href="https://github.com/aferapokitaysky">
+<img src="https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td align="center" width="25%">
+
+<a href="https://t.me/cia0x">
+<img src="https://img.shields.io/badge/TELEGRAM-161b22?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+
+</td>
+<td align="center" width="25%">
+
+<a href="mailto:emoclxn481@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080c16,45:14213d,100:2563eb&height=100&section=footer" />
+
+</div>
