@@ -235,9 +235,10 @@ Open to opportunities
 </tr>
 </table>
 
-## Additional projects
+<details>
+<summary><strong>Additional projects</strong></summary>
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 <h3>Nox</h3>
@@ -272,11 +273,13 @@ Open to opportunities
 </tr>
 </table>
 
+</details>
+
 ---
 
 ## Engineering interests
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
